@@ -4,7 +4,4 @@
     <option name="sdkName" value="uv (100DaysofPython_Day16)" />
   </component>
   <component name="ProjectRootManager" version="2" project-jdk-name="uv (100DaysofPython_Day16)" project-jdk-type="Python SDK" />
-  <component name="PyPackaging">
-    <option name="earlyReleasesAsUpgrades" value="true" />
-  </component>
 </project>
